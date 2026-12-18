@@ -1,0 +1,17 @@
+# topic|question|option A|option B|option C|option D|correct letter
+Lists|Which pair of brackets creates a list?|{ }|[ ]|( )|< >|B
+Lists|What is the index of the first item in a list?|1|0|-1|The length of the list|B
+Lists|What does names.append("Asha") do?|Deletes Asha from the list|Adds Asha at the end of the list|Sorts the list|Counts how many times Asha appears|B
+Lists|What does len(["pen", "book", "bag"]) return?|pen|0|3|2|C
+Dictionaries|Which pair of brackets creates a dictionary?|[ ]|{ }|( )|< >|B
+Dictionaries|A dictionary stores data as what?|Only numbers|Index and value pairs|Key and value pairs|A single string|C
+Dictionaries|student = {"name": "Ravi", "mark": 80}. How do you read the mark?|student(mark)|student["mark"]|student.1|student{mark}|B
+Dictionaries|What happens if the same key is written twice in a dictionary?|Python keeps both values|Python raises an error at once|The later value replaces the earlier one|The key is deleted|C
+Functions|Which keyword defines a function?|func|define|def|function|C
+Functions|What is the job of the return statement?|It stops the whole program forever|It sends a value back to the caller|It prints the value on the screen only|It deletes the function|B
+Functions|A value passed into a function when you call it is called what?|A loop|An argument|A dictionary key|A comment|B
+Functions|Why do we put scoring logic inside a function?|So the same steps can be reused|So Python skips the quiz|So lists cannot be used|So the file cannot be saved|A
+Loops|Which loop keeps running while a condition stays true?|for|while|def|if|B
+Loops|What does break do inside a loop?|Skips one item and continues|Leaves the loop immediately|Restarts the program|Adds one to the score|B
+Loops|What sequence does range(3) produce?|1, 2, 3|0, 1, 2|3, 2, 1|0, 1, 2, 3|B
+Loops|A for loop over a list of answers is used here to do what?|Open a new window|Visit each answer and count the score|Delete data.txt|Install Streamlit|B
